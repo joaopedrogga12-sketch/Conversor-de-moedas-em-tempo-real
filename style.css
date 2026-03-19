@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #060a2e;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    color: white;
+}
+
+.titulo-principal {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 10px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.status-api {
+    color: #9fe331;
+    font-size: 14px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.status-api::before {
+    content: "● ";
+}
+
+.converter-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    color: #5d7079;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.input-container {
+    display: flex;
+    align-items: center;
+    border: 1px solid #d3d9d9;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.input-container input {
+    border: none;
+    outline: none;
+    font-size: 20px;
+    font-weight: bold;
+    flex: 1;
+    color: #2e3333;
+}
+
+.currency-select {
+    background: transparent;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    outline: none;
+    color: #2e3333;
+}
+
+.swap-container {
+    display: flex;
+    justify-content: center;
+    margin: -25px 0;
+    position: relative;
+    z-index: 2;
+}
+
+.swap-button {
+    background: white;
+    border: 1px solid #d3d9d9;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-submit {
+    background-color: #9fe331;
+    color: #163300;
+    border: none;
+    width: 100%;
+    padding: 16px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+.idioma-container {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.idioma-select {
+    background: #1a237e;
+    color: white;
+    border: 1px solid #3949ab;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+@keyframes surgirDoFundo {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animar-entrada {
+    animation: surgirDoFundo 0.8s ease-out;
+}

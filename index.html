@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Moedas em Tempo Real</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="idioma-container">
+        <select id="language-select" class="idioma-select">
+            <option value="pt">Português (PT)</option>
+            <option value="en">English (EN)</option>
+            <option value="es">Español (ES)</option>
+            <option value="de">Deutsch (DE)</option>
+            <option value="fr">Français (FR)</option>
+        </select>
+    </div>
+
+   <main class="container-principal animar-entrada">
+    
+    <h1 id="main-title" class="titulo-principal">Conversor de Moedas em Tempo Real</h1>
+    <p id="status-text" class="status-api">Conectado ao Mercado Financeiro</p>
+
+    <div class="converter-card">
+       
+            
+            <div class="input-group">
+                <label id="label-amount" for="amount">Quantia</label>
+                <div class="input-container">
+                    <input type="number" id="amount" value="1000">
+                    <select id="currency-from" class="currency-select">
+                        <option value="BRL">BRL</option>
+                        <option value="USD">USD</option>
+                        <option value="EUR">EUR</option>
+                        <option value="GBP">GBP</option>
+                        <option value="ARS">ARS</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="swap-container">
+                <button class="swap-button">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M7 10L12 5L17 10M17 14L12 19L7 14" stroke="#00b9ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="input-group">
+                <label id="label-to" for="result">Converter para</label>
+                <div class="input-container">
+                    <input type="text" id="result" value="0,00" readonly>
+                    <select id="currency-to" class="currency-select">
+                        <option value="USD">USD</option>
+                        <option value="EUR">EUR</option>
+                        <option value="GBP">GBP</option>
+                        <option value="ARS">ARS</option>
+                        <option value="BRL">BRL</option>
+                    </select>
+                </div>
+            </div>
+
+           <button id="btn-send" class="btn-submit">Ver Cotação Atual</button>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
